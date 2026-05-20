@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 	package com.SpringBoot.rest.api.controller;
+=======
+package com.SpringBoot.rest.api.controller;
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

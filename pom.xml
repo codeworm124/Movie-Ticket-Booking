@@ -55,12 +55,15 @@
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>
+<<<<<<< HEAD
     <groupId>org.projectlombok</groupId>
     <artifactId>lombok</artifactId>
     <version>1.18.30</version> <!-- use latest if possible -->
     <scope>provided</scope>
 </dependency>
 		<dependency>
+=======
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>

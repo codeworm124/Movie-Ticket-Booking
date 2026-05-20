@@ -20,7 +20,11 @@ public class MovieServiceImplement implements MovieService{
 	public Movies addMovie(MovieDto movieDto) {
 		
 		Movies movie=new Movies();
+<<<<<<< HEAD
 		movie.setName(movieDto.getName());
+=======
+		movie.setTitle(movieDto.getName());
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 		movie.setDescription(movieDto.getDescription());
 		movie.setGenre(movieDto.getGenre());
 		movie.setReleasedate(movieDto.getReleasedate());
@@ -93,7 +97,11 @@ public class MovieServiceImplement implements MovieService{
 		movie.setGenre(movieDto.getGenre());
 		movie.setLanguage(movieDto.getLanguage());
 		movie.setReleasedate(movieDto.getReleasedate());
+<<<<<<< HEAD
 		movie.setName(movieDto.getName());
+=======
+		movie.setTitle(movieDto.getName());
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 		
 		return movieRepository.save(movie);
 	}

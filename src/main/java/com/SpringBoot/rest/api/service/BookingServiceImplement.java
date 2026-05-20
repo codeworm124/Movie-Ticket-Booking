@@ -48,7 +48,11 @@ public class BookingServiceImplement implements BookingService{
 		Users user=userRepository.findById(bookingDto.getUserId())
 				.orElseThrow(()->new RuntimeException("Not user found of given id:"+bookingDto.getUserId()));
 		Booking booking=new Booking();
+<<<<<<< HEAD
 		booking.setBookingStatus(BookingStatus.PENDING);
+=======
+		booking.setStatus(BookingStatus.PENDING);
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 		
 		booking.setNumberOfSeats(bookingDto.getNumberOfSeats());
 		booking.setPrice(calculateTotalAmount(show.getPrice(),bookingDto.getNumberOfSeats()));
@@ -73,7 +77,11 @@ public class BookingServiceImplement implements BookingService{
 	    // Step 1: Get all occupied seats (excluding cancelled bookings)
 	    Set<String> occupiedSeats = new HashSet<>();
 	    for (Booking booking : show.getBookings()) {
+<<<<<<< HEAD
 	        if (booking.getBookingStatus() != BookingStatus.CANCELLED) {
+=======
+	        if (booking.getStatus() != BookingStatus.CANCELLED) {
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 	            occupiedSeats.addAll(booking.getSeatNumbers());
 	        }
 	    }
@@ -101,7 +109,11 @@ public class BookingServiceImplement implements BookingService{
 		
 		int bookedSeats=0;
 		for(Booking booking:show.getBookings()) {
+<<<<<<< HEAD
 			if(booking.getBookingStatus()!=BookingStatus.CANCELLED) {
+=======
+			if(booking.getStatus()!=BookingStatus.CANCELLED) {
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 				bookedSeats+=booking.getNumberOfSeats();
 			}
 		}
@@ -132,11 +144,19 @@ public class BookingServiceImplement implements BookingService{
 		 Booking booking=bookingRepository.findById(id)
 				 .orElseThrow(()->new RuntimeException("No Booking found for this Id:"+id));
 		 
+<<<<<<< HEAD
 		 if(booking.getBookingStatus()!=BookingStatus.PENDING) {
 			 throw new RuntimeException("Booking is not in pending state"); //while creating booking its status initially to PENDING
 		 }
 		 //payment process
 		 booking.setBookingStatus(BookingStatus.CONFIRMED);
+=======
+		 if(booking.getStatus()!=BookingStatus.PENDING) {
+			 throw new RuntimeException("Booking is not in pending state"); //while creating booking its status initially to PENDING
+		 }
+		 //payment process
+		 booking.setStatus(BookingStatus.CONFIRMED);
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 		 return bookingRepository.save(booking);
 		 
 	}
@@ -148,7 +168,11 @@ public class BookingServiceImplement implements BookingService{
 				.orElseThrow(()->new RuntimeException("No Booking found for this Id:"+id));
 		
 		validateCancellation(booking);//can not cancel booking just before 2 hr of starting show 
+<<<<<<< HEAD
 		booking.setBookingStatus(BookingStatus.CANCELLED);
+=======
+		booking.setStatus(BookingStatus.CANCELLED);
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 		return bookingRepository.save(booking); 
 	}
 
@@ -161,7 +185,11 @@ public class BookingServiceImplement implements BookingService{
 			throw new RuntimeException("Cannot cancel Booking");
 		}
 		
+<<<<<<< HEAD
 		if(booking.getBookingStatus()==BookingStatus.CANCELLED) {
+=======
+		if(booking.getStatus()==BookingStatus.CANCELLED) {
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 			throw new RuntimeException("Booking already been cancelled");
          }
 	}

@@ -13,10 +13,15 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
+<<<<<<< HEAD
 import lombok.Data;
 
 @Entity
 @Data
+=======
+
+@Entity
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 @Table
 public class Booking {
 
@@ -44,9 +49,82 @@ public class Booking {
 	
 	
 	
+<<<<<<< HEAD
 	
 
 	
+=======
+	@Override
+	public String toString() {
+		return "Booking [id=" + id + ", numberOfSeats=" + numberOfSeats + ", bookingtime=" + bookingtime + ", price="
+				+ price + ", status=" + bookingStatus + ", seatNumbers=" + seatNumbers + ", user=" + user + ", show=" + show
+				+ "]";
+	}
+
+	public Long getId() {
+		return id;
+	}
+
+	public void setId(Long id) {
+		this.id = id;
+	}
+
+	public Integer getNumberOfSeats() {
+		return numberOfSeats;
+	}
+
+	public void setNumberOfSeats(Integer numberOfSeats) {
+		this.numberOfSeats = numberOfSeats;
+	}
+
+	public LocalDateTime getBookingtime() {
+		return bookingtime;
+	}
+
+	public void setBookingtime(LocalDateTime bookingtime) {
+		this.bookingtime = bookingtime;
+	}
+
+	public Double getPrice() {
+		return price;
+	}
+
+	public void setPrice(Double price) {
+		this.price = price;
+	}
+
+	public BookingStatus getStatus() {
+		return bookingStatus;
+	}
+
+	public void setStatus(BookingStatus status) {
+		this.bookingStatus = status;
+	}
+
+	public List<String> getSeatNumbers() {
+		return seatNumbers;
+	}
+
+	public void setSeatNumbers(List<String> seatNumbers) {
+		this.seatNumbers = seatNumbers;
+	}
+
+	public Users getUser() {
+		return user;
+	}
+
+	public void setUser(Users user) {
+		this.user = user;
+	}
+
+	public Shows getShow() {
+		return show;
+	}
+
+	public void setShow(Shows show) {
+		this.show = show;
+	}
+>>>>>>> 91d87cb196341f4ce83d14d4e984e9cf791988c2
 
 	
 }
